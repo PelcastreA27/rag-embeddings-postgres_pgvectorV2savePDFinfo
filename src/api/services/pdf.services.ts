@@ -12,7 +12,7 @@ export class PdfService {
 
       // Dividir texto en fragmentos (chunks)
       const chunkSize = 500;
-      const chunks: string[] = [];
+      const chunks: string[] = [];0
       for (let i = 0; i < fullText.length; i += chunkSize) {
         chunks.push(fullText.slice(i, i + chunkSize));
       }
